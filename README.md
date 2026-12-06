@@ -231,3 +231,5 @@ Database juga menerapkan beberapa aturan relasi:
 - `ON UPDATE CASCADE` memungkinkan perubahan nilai Primary Key diteruskan ke Foreign Key yang terkait.
 
 ## Dokumentasi
+https://github.com/user-attachments/assets/02234200-c476-40a9-bf8e-3c36ea867bce
+
