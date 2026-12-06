@@ -1,0 +1,28 @@
+<h2>{{form_title}}</h2>
+
+<form action="{{form_action}}" method="POST">
+    <label>Kode Kamar</label>
+    <input type="text" name="kode_kamar" value="{{kode_kamar}}" placeholder="Contoh: KCG-01" required>
+
+    <label>Jenis Hewan</label>
+    <select name="jenis_hewan" required>
+        <option value="">Pilih Jenis Hewan</option>
+        <option value="Kucing" {{jenis_kucing}}>Kucing</option>
+        <option value="Anjing" {{jenis_anjing}}>Anjing</option>
+        <option value="Kelinci" {{jenis_kelinci}}>Kelinci</option>
+        <option value="Hamster" {{jenis_hamster}}>Hamster</option>
+    </select>
+
+    <label>Harga per Hari</label>
+    <input type="number" name="harga_per_hari" value="{{harga_per_hari}}" min="0" placeholder="Masukkan harga per hari" required>
+
+    <label>Status Kamar</label>
+    <select name="status_kamar" required>
+        <option value="">Pilih Status</option>
+        <option value="Tersedia" {{status_tersedia}}>Tersedia</option>
+        <option value="Terisi" {{status_terisi}}>Terisi</option>
+    </select>
+
+    <button type="submit">Simpan</button>
+    <a href="index.php?entity=kamar" class="btn-back">Kembali</a>
+</form>

@@ -1,0 +1,13 @@
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label>Nama Pemilik:</label>
+        <input type="text" name="nama_pemilik" value="{{nama_pemilik}}" placeholder="Masukkan nama pemilik" required>
+    </div>
+    <div>
+        <label>Kontak:</label>
+        <input type="text" name="no_hp" value="{{no_hp}}" placeholder="Masukkan nomor HP" required>
+    </div>
+    <button type="submit">Simpan</button>
+    <a href="index.php?entity=pemilik" class="btn-back">Kembali</a>
+</form>

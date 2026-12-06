@@ -1,0 +1,31 @@
+<h2>{{form_title}}</h2>
+
+<form action="{{form_action}}" method="POST">
+    <label>Nama Pemilik - Nama Hewan</label>
+    <select name="id_hewan" required>
+        <option value="">Pilih Pemilik dan Hewan</option>
+        {{hewan_options}}
+    </select>
+
+    <label>Kamar</label>
+    <select name="id_kamar" required>
+        <option value="">Pilih Kamar</option>
+        {{kamar_options}}
+    </select>
+
+    <label>Tanggal Masuk</label>
+    <input type="date" name="tanggal_masuk" value="{{tanggal_masuk}}" required>
+
+    <label>Tanggal Keluar</label>
+    <input type="date" name="tanggal_keluar" value="{{tanggal_keluar}}" required>
+
+    <label>Status Penitipan</label>
+    <select name="status_penitipan" required>
+        <option value="">Pilih Status</option>
+        {{status_options}}
+    </select>
+
+    <!-- Tombol menyimpan dan kembali -->
+    <button type="submit">Simpan</button>
+    <a href="index.php?entity=penitipan" class="btn-back">Kembali</a>
+</form>

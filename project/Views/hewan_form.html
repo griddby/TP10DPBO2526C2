@@ -1,0 +1,23 @@
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <label>Pemilik</label>
+    <select name="id_pemilik" required>
+        <option value="">Pilih Pemilik</option>
+        {{pemilik_options}}
+    </select>
+
+    <label>Nama Hewan</label>
+    <input type="text" name="nama_hewan" value="{{nama_hewan}}" placeholder="Masukkan nama hewan" required>
+
+    <label>Jenis hewan</label>
+    <select name="jenis_hewan" required>
+        <option value="">Pilih Jenis Hewan</option>
+        <option value="Kucing" {{jenis_kucing}}>Kucing</option>
+        <option value="Anjing" {{jenis_anjing}}>Anjing</option>
+        <option value="Kelinci" {{jenis_kelinci}}>Kelinci</option>
+        <option value="Hamster" {{jenis_hamster}}>Hamster</option>
+    </select>
+    
+    <button type="submit">Simpan</button>
+    <a href="index.php?entity=pemilik" class="btn-back">Kembali</a>
+</form>
