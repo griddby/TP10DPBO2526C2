@@ -1,5 +1,8 @@
 # Tugas Praktikum 10 DPBO
 
+## Janji
+Saya Ingrid Gabryella Nainggolan dengan NIM 2506442 mengerjakan TP 4 dalam mata kuliah Desain dan Pemrograman Berorientasi Objek untuk keberkahan-Nya maka saya tidak melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin.
+
 ## PetStay - Sistem Informasi Penitipan Hewan
 
 ## Deskripsi Program
